@@ -68,15 +68,17 @@ class LscPtzButton(ButtonEntity):
             )
             await _call(self._session, self._url, body, self._auth)
             return
+        # A button press is momentary in Home Assistant. Use a stronger,
+        # longer pulse so horizontal movement is clearly visible.
         body = (
             '<tptz:ContinuousMove xmlns:tptz="http://www.onvif.org/ver20/ptz/wsdl">'
             '<tptz:ProfileToken>Profile_0</tptz:ProfileToken>'
             '<tptz:Velocity><tt:PanTilt xmlns:tt="http://www.onvif.org/ver10/schema" '
-            f'x="{self._pan * 0.35:.3f}" y="{self._tilt * 0.35:.3f}"/></tptz:Velocity>'
+            f'x="{self._pan * 0.75:.3f}" y="{self._tilt * 0.75:.3f}"/></tptz:Velocity>'
             '</tptz:ContinuousMove>'
         )
         await _call(self._session, self._url, body, self._auth)
-        await asyncio.sleep(0.35)
+        await asyncio.sleep(0.8)
         await LscPtzButton._stop_command(self._session, self._url, self._auth)
 
     @staticmethod
