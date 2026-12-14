@@ -2,7 +2,8 @@
 
 Une intégration Home Assistant expérimentale pour les caméras LSC/Tuya fonctionnant avec le toolkit local et son serveur ONVIF.
 
-[![Ajouter l’intégration à Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=lsc_tuya)
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=louigiiii&repository=lsc-tuya-home-assistant-beta&category=integration)
+
 
 ## Important
 
