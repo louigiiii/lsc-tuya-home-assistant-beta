@@ -1,0 +1,19 @@
+ptz_move:
+  name: Move PTZ
+  fields:
+    pan:
+      required: true
+      selector: {number: {min: -1, max: 1, step: 0.1}}
+    tilt:
+      required: true
+      selector: {number: {min: -1, max: 1, step: 0.1}}
+    speed:
+      default: 1
+      selector: {number: {min: 0.1, max: 1, step: 0.1}}
+    duration:
+      default: 1
+      selector: {number: {min: 0.1, max: 10, step: 0.1, unit_of_measurement: s}}
+ptz_stop:
+  name: Stop PTZ
+ptz_home:
+  name: Home PTZ
