@@ -1,6 +1,7 @@
 DOMAIN = "lsc_tuya"
 CONF_HOST = "host"
 CONF_ONVIF_PORT = "onvif_port"
+CONF_PORT = "port"
 CONF_RTSP_PORT = "rtsp_port"
 CONF_USERNAME = "username"
 CONF_PASSWORD = "password"
