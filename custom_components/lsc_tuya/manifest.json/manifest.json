@@ -1,0 +1,11 @@
+{
+  "domain": "lsc_tuya",
+  "name": "LSC Tuya Local Camera",
+  "version": "0.1.0",
+  "documentation": "https://github.com/tasarren/lsc-tuya-toolkit",
+  "issue_tracker": "https://github.com/tasarren/lsc-tuya-toolkit/issues",
+  "codeowners": ["@tasarren"],
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "requirements": []
+}
